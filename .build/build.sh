@@ -60,10 +60,8 @@ ln -s python3-config python-config
 wget -O get-pip.py 'https://bootstrap.pypa.io/get-pip.py'
 python get-pip.py --disable-pip-version-check --no-cache-dir "pip==18.1"
 pip --version;
+pip install --upgrade pip
 rm -f get-pip.py
-
-
-#install pip libs which require cMake
 
 
 #remove build packages
