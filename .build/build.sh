@@ -68,7 +68,7 @@ rm -f get-pip.py
 apt-get purge -y $buildPackages
 apt autoremove -y
 
-$aptInstall mysql-client default-libmysqlclient-dev libldap2-dev libsasl2-dev gcc curl gettext mongo-tools libkrb5-dev
+$aptInstall wget mysql-client default-libmysqlclient-dev libldap2-dev libsasl2-dev gcc curl gettext mongo-tools libkrb5-dev
 
 #postgres package fix see https://github.com/debuerreotype/docker-debian-artifacts/issues/24
 mkdir -p /usr/share/man/man1
@@ -76,6 +76,12 @@ mkdir -p /usr/share/man/man7
 curl -L https://www.postgresql.org/media/keys/ACCC4CF8.asc | apt-key add -
 echo "deb http://apt.postgresql.org/pub/repos/apt/ stretch-pgdg main" >> /etc/apt/sources.list.d/pgdg.list
 $aptInstall libpq-dev postgresql postgresql-contrib
+
+wget https://downloads.mariadb.com/MariaDB/mariadb_repo_setup
+echo "fc84b8954141ed3c59ac7a1adfc8051c93171bae7ba34d7f9aeecd3b148f1527  mariadb_repo_setup" | sha256sum -c -
+chmod +x mariadb_repo_setup
+./mariadb_repo_setup --mariadb-server-version="mariadb-10.4"
+$aptInstall libmariadb3 libmariadb-dev
 
 #cleanup
 apt-get clean
