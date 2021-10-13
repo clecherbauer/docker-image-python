@@ -1,4 +1,4 @@
-FROM registry.gitlab.com/clecherbauer/docker-images/debian:stretch
+FROM registry.gitlab.com/clecherbauer/docker-images/debian:buster
 
 USER root
 
