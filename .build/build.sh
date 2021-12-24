@@ -68,7 +68,7 @@ rm -f get-pip.py
 apt-get purge -y $buildPackages
 apt autoremove -y
 
-$aptInstall wget gnupg default-mysql-client default-libmysqlclient-dev libldap2-dev libsasl2-dev gcc curl gettext mongo-tools libkrb5-dev
+$aptInstall wget gnupg default-mysql-client default-libmysqlclient-dev libldap2-dev libsasl2-dev gcc curl gettext libkrb5-dev
 
 #postgres package fix see https://github.com/debuerreotype/docker-debian-artifacts/issues/24
 mkdir -p /usr/share/man/man1

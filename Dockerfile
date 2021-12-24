@@ -1,4 +1,4 @@
-FROM registry.gitlab.com/clecherbauer/docker-images/debian:buster
+FROM registry.gitlab.com/clecherbauer/docker-images/debian:bullseye
 
 USER root
 
