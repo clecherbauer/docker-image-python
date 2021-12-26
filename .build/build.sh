@@ -79,7 +79,7 @@ $aptInstall libpq-dev postgresql postgresql-contrib
 
 wget https://downloads.mariadb.com/MariaDB/mariadb_repo_setup
 chmod +x mariadb_repo_setup
-./mariadb_repo_setup --mariadb-server-version="mariadb-10.4"
+./mariadb_repo_setup --mariadb-server-version="mariadb-10.5"
 $aptInstall libmariadb3 libmariadb-dev
 
 #cleanup
