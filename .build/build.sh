@@ -72,11 +72,11 @@ $aptInstall wget gnupg default-mysql-client default-libmysqlclient-dev libldap2-
 
 #postgres-client
 #postgres package fix see https://github.com/debuerreotype/docker-debian-artifacts/issues/24
-mkdir -p /usr/share/man/man1
-mkdir -p /usr/share/man/man7
-curl -L https://www.postgresql.org/media/keys/ACCC4CF8.asc | apt-key add -
-echo "deb http://apt.postgresql.org/pub/repos/apt/ stretch-pgdg main" >> /etc/apt/sources.list.d/pgdg.list
-$aptInstall libpq-dev postgresql postgresql-contrib
+#mkdir -p /usr/share/man/man1
+#mkdir -p /usr/share/man/man7
+#curl -L https://www.postgresql.org/media/keys/ACCC4CF8.asc | apt-key add -
+#echo "deb http://apt.postgresql.org/pub/repos/apt/ stretch-pgdg main" >> /etc/apt/sources.list.d/pgdg.list
+#$aptInstall libpq-dev postgresql postgresql-contrib
 
 #mariadb-client
 wget https://downloads.mariadb.com/MariaDB/mariadb_repo_setup
