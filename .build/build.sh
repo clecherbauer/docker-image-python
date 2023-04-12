@@ -58,7 +58,7 @@ ln -s python3-config python-config
 
 #install pip
 wget -O get-pip.py 'https://bootstrap.pypa.io/get-pip.py'
-python get-pip.py --disable-pip-version-check --no-cache-dir "pip==18.1"
+python get-pip.py --disable-pip-version-check --no-cache-dir "pip==$PYTHON_PIP_VERSION"
 pip --version;
 pip install --upgrade pip
 rm -f get-pip.py
